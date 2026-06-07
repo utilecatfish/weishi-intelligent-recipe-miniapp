@@ -1,0 +1,51 @@
+# Source and private project files
+src/
+front/
+db/
+scripts/
+project/
+pom.xml
+docker-compose.yml
+application*.yml
+*.properties
+*.p12
+*.jks
+*.pem
+*.key
+
+# Build and runtime output
+target/
+logs/
+uploads/
+unpackage/
+dist/
+build/
+*.jar
+*.class
+*.log
+*.rdb
+*.db
+*.sql
+
+# Archives and large media
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.mp4
+*.mov
+*.iso
+*.exe
+
+# OS and editor metadata
+.DS_Store
+__MACOSX/
+Thumbs.db
+.idea/
+.vscode/
+
+# Keep curated public assets only
+!assets/
+!assets/logo.png
+!assets/miniapp-qrcode.jpg
